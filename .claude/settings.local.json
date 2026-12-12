@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(curl -s http://localhost:5173/tanabata)",
+      "Bash(ls -la ~/Desktop/)",
+      "Read(//Users/methasitpumrit/Desktop/**)",
+      "Bash(mkdir -p ~/Desktop/Screenshots ~/Desktop/\"Screen Recordings\" ~/Desktop/Code ~/Desktop/Documents)",
+      "Bash(mv ~/Desktop/Screenshot* ~/Desktop/Screenshots/)",
+      "Bash(mv ~/Desktop/\"Touch Bar Shot\"* ~/Desktop/Screenshots/)",
+      "Bash(mv ~/Desktop/\"Screen Recording\"* ~/Desktop/\"Screen Recordings/\")",
+      "Bash(mv ~/Desktop/*.pdf ~/Desktop/Documents/)",
+      "Bash(mv ~/Desktop/*.jpg ~/Desktop/Documents/)",
+      "Bash(md5 ~/Desktop/Screenshots/*.png)",
+      "Bash(awk -F'= ' '{print $2, $0}')",
+      "Bash(awk 'prev==$1{print $0} {prev=$1}')",
+      "Bash(ls ~/Roblox/ 2>/dev/null && echo \"Found\" || echo \"Not found\")",
+      "Read(//Users/methasitpumrit/**)",
+      "Bash(xattr -d com.apple.quarantine ~/Library/Roblox/Plugins/Rojo.rbxm)",
+      "Bash(brew --version)",
+      "Bash(curl -s https://api.github.com/repos/argon-rbx/argon/releases/latest)"
+    ],
+    "additionalDirectories": [
+      "/Users/methasitpumrit/Desktop"
+    ]
+  }
+}
